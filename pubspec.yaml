@@ -1,0 +1,56 @@
+name: pinisi_menang
+description: "Aplikasi Tim Pemenangan Caleg DPRD - Kabupaten Bulukumba"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  provider: ^6.1.2
+
+  # Local offline-first database (penting karena sinyal di pelosok dapil sering lemah)
+  sqflite: ^2.3.3
+  sqflite_common_ffi: ^2.4.2
+  sqflite_common_ffi_web: ^1.0.0
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # Kamera & galeri untuk materi kampanye & laporan lapangan
+  image_picker: ^1.1.2
+
+  # Lokasi GPS untuk bukti laporan lapangan relawan
+  geolocator: ^13.0.1
+
+  # Grafik rekap suara
+  fl_chart: ^0.69.0
+
+  # Format tanggal & angka ala Indonesia
+  intl: ^0.19.0
+
+  # Bagikan materi kampanye ke WhatsApp dll
+  share_plus: ^10.0.2
+
+  # Tarik untuk refresh
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#1A237E"
+  adaptive_icon_foreground: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
